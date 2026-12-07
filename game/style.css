@@ -1,0 +1,41 @@
+/* Lantern Derby — page chrome around the canvas. The game itself is
+   drawn on the canvas; this only centres it and keeps it readable. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0b1524;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  width: min(1280px, 100vw);
+  padding: 0;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #101c2e;
+  cursor: crosshair;
+}
+
+.fallback {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+  margin: 10px 16px 16px;
+}
